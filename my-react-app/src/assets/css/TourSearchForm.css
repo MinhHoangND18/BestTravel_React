@@ -1,0 +1,175 @@
+/* Main form container
+.search-form--tour {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.search-form__title h1 {
+  color: #2a5885;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  text-align: center;
+}
+.search-from__content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.form-group, .frm-flight-from {
+  flex: 1;
+  min-width: 200px;
+  position: relative;
+}
+
+.label-search-form {
+  display: block;
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.input-default {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+.input-default:focus {
+  border-color: #ff6b00;
+  outline: none;
+}
+
+.popup-form {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+  background: #fff;
+  display: block;
+  position: relative;
+}
+
+.popup-form:after {
+  content: "▼";
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 12px;
+  color: #666;
+}
+
+
+#duration_form {
+  position: absolute;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  width: 100%;
+  z-index: 100;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.filter_row {
+  padding: 10px 15px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+.filter_row:hover {
+  background: #f5f5f5;
+}
+
+
+.radio_custom {
+  display: block;
+  position: relative;
+  padding-left: 30px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.radio_custom input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.checkmark {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 20px;
+  width: 20px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+}
+
+.radio_custom:hover input ~ .checkmark {
+  background-color: #f1f1f1;
+}
+
+.radio_custom input:checked ~ .checkmark {
+  background-color: #ff6b00;
+  border-color: #ff6b00;
+}
+
+.checkmark:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+.radio_custom input:checked ~ .checkmark:after {
+  display: block;
+}
+
+.radio_custom .checkmark:after {
+  top: 6px;
+  left: 6px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: white;
+}
+.btn-orange--mod {
+  background: linear-gradient(to right, #ff6b00, #ff8c00);
+  color: white;
+  border: none;
+  padding: 14px 20px;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  width: 100%;
+  margin-top: 15px;
+}
+
+.btn-orange--mod:hover {
+  background: linear-gradient(to right, #ff8c00, #ff6b00);
+  box-shadow: 0 4px 8px rgba(255, 107, 0, 0.3);
+}
+
+@media (max-width: 768px) {
+  .search-from__content {
+    flex-direction: column;
+  }
+  
+  .form-group, .frm-flight-from {
+    min-width: 100%;
+  }
+} */

@@ -1,0 +1,21 @@
+.core-value__item {
+  display: flex;
+  flex-direction: column;   /* icon trên, chữ dưới */
+  align-items: center;      /* căn giữa ngang */
+  justify-content: center;  /* căn giữa dọc */
+  text-align: center;
+  padding: 15px 20px;
+}
+
+.core-value__item i {
+  font-size: 32px;          /* chỉnh size icon */
+  color: #f37021;           /* màu cam */
+  margin-bottom: 8px;       /* tạo khoảng cách icon - text */
+}
+
+.core-value__item .text-description label {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  text-transform: capitalize; /* Viết hoa chữ cái đầu như ảnh 2 */
+}

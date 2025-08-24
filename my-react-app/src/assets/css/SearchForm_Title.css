@@ -1,0 +1,116 @@
+/*
+.container {
+  position: relative ;
+  text-align: center ;
+  background: url('background-image-url.jpg') no-repeat center center !important;
+  background-size: cover !important;
+  padding: 20px 0 !important;
+  min-height: 200px !important;
+}
+
+.search-form__title {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  color: white !important;
+  font-family: Arial, sans-serif !important;
+  text-align: center !important;
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+.search-form__title h1 {
+  margin: 0 !important;
+  font-size: 2em !important;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7) !important;
+}
+
+.btn-video {
+  display: flex !important;
+  align-items: center !important;
+  margin-top: 10px !important;
+  cursor: pointer !important;
+  color: white !important;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7) !important;
+}
+
+.btn-video img {
+  margin-right: 5px !important;
+}
+
+.desc {
+  margin-top: 10px !important;
+}
+
+.search-from__content {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  margin-top: 20px !important;
+}
+
+.search-from__content__form {
+  display: flex !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  align-items: center !important;
+}
+
+.form-group, .frm-flight-from, .search-from__content__form__date {
+  margin: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+}
+
+.search-from__content__from__des__input, .search-from__content__form__date__input {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+}
+
+.ico-carbon-time, .ico-calendar {
+  display: none !important; 
+}
+
+.duration-form, .bpv-date-input {
+  padding: 10px !important;
+  border: none !important;
+  border-radius: 20px !important;
+  background-color: rgba(255, 255, 255, 0.9) !important;
+  text-align: center !important;
+  width: 120px !important;
+  cursor: pointer !important;
+}
+
+.bpv-date-input {
+  font-size: 14px !important; 
+}
+
+.btn-orange {
+  background-color: #f28c38 !important;
+  color: white !important;
+  padding: 10px 20px !important;
+  border: none !important;
+  border-radius: 25px !important;
+  cursor: pointer !important;
+  margin-left: 10px !important;
+}
+
+.btn-orange:hover {
+  background-color: #e07b2e !important;
+}
+
+.twitter-typeahead, .tt-dropdown-menu, #duration_form {
+  display: none !important;
+}
+
+
+.form-control, .input-default, .tt-input, .tt-hint {
+  display: none !important;
+}
+
+
+.label-search-form {
+  display: none !important; 
+}
+  */

@@ -1,0 +1,46 @@
+
+/* Container bao lịch */
+.react-datepicker {
+  display: flex !important;
+  flex-direction: row; /* 2 tháng nằm ngang */
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 8px;
+  font-family: Arial, sans-serif;
+}
+
+/* Mỗi tháng */
+.react-datepicker__month-container {
+  margin: 0 10px;
+}
+
+/* Header tháng */
+.react-datepicker__header {
+  background: white;
+  border-bottom: 1px solid #eee;
+  padding-top: 4px;
+}
+
+/* Ô ngày */
+.react-datepicker__day {
+  width: 36px;
+  height: 36px;
+  line-height: 36px;
+  margin: 2px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.react-datepicker__day:hover {
+  background: #f0f0f0;
+}
+
+.react-datepicker__day--selected {
+  background-color: #f47921;
+  color: white;
+}
+
+.react-datepicker__day--today {
+  border: 1px solid #f47921;
+  border-radius: 30px;
+}

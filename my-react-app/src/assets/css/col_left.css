@@ -1,0 +1,11 @@
+/* .container {
+  display: flex;
+}
+.col-left {
+  order: 0; 
+  width: 300px;
+}
+.col-right {
+  order: 1; 
+  flex: 1;
+} */

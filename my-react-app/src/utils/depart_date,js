@@ -1,0 +1,33 @@
+
+document.addEventListener("DOMContentLoaded", function () {
+            // Lấy ngày hôm nay theo định dạng YYYY-MM-DD
+            const today = new Date();
+            const yyyy = today.getFullYear();
+            const mm = String(today.getMonth() + 1).padStart(2, '0');
+            const dd = String(today.getDate()).padStart(2, '0');
+            const todayStr = `${dd}-${mm}-${yyyy}`;
+
+            // Gán giá trị mặc định vào ô input
+            document.getElementById("departure_date").value = todayStr;
+
+            flatpickr(".bpv-date-input", {
+            dateFormat: "d-m-Y",
+            minDate: "01-01-2025",
+            maxDate: "31-12-2026",
+            allowInput: false,
+            showMonths: 2,
+            defaultDate: todayStr,
+            onChange: function (selectedDates, dateStr) {
+                document.getElementById("departure_date").value = dateStr;
+
+                if (typeof change_datepicker_date === "function") {
+                change_datepicker_date('#departure_date', '', '');
+                }
+            }
+            });
+
+            // Cho phép click vào icon để mở lịch
+            document.querySelector(".ico-calendar").addEventListener("click", function () {
+            document.querySelector(".bpv-date-input")._flatpickr.open();
+            });
+        });

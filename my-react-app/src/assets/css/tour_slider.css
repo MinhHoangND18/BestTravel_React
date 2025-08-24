@@ -1,0 +1,104 @@
+/* .tour-slider {
+  position: relative;
+  max-height: 620px;
+  overflow: hidden;
+}
+
+.fotorama-tour-detail {
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background: #fff;
+  padding: 10px;
+  height: 600px;
+  width: 900px;
+}
+
+.fotorama-tour-detail .slick-slide {
+  padding: 0;
+  height: 600px;
+  width: 800px;
+  position: relative;
+}
+
+.slick-slide-container {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.fotorama-tour-detail .slick-slide img {
+  object-fit: cover; 
+  border-radius: 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  width: 800px;
+  height: 600px;
+  display: block;
+}
+
+.fotorama-tour-detail .slick-track {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.custom-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.prev-arrow {
+  left: 10px;
+}
+
+.next-arrow {
+  right: 10px;
+}
+
+.play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 40px;
+  color: white;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.count-img {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+}
+
+.count-img .ico-camera {
+  margin-left: 5px;
+} */

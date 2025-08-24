@@ -1,0 +1,65 @@
+/* Đặt section làm flex container dọc
+section.container.margin-bottom-60 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; 
+}
+
+
+.text-center.margin-top-40 {
+  text-align: center;
+  margin-top: 40px;
+}
+
+
+.space-fixed.space-fixed-tour {
+  margin-bottom: 20px;
+}
+
+
+.col-right,
+.col-left {
+  display: inline-block; 
+  vertical-align: top; 
+}
+.col-right {
+  width: 70%; 
+  padding-right: 20px; 
+}
+
+.col-left {
+  width: 25%; 
+}
+
+.list_search__item {
+  display: flex;
+  flex-direction: column;
+}
+
+.list_search__item__img {
+  order: 1; 
+}
+
+.list_search__item__info {
+  order: 2; 
+}
+
+.list_search__item__info__route,
+.list_search__item__info__theme,
+.see-deal,
+.why_book {
+  order: 3;
+}
+
+.list_search__item__price {
+  order: 4; 
+}
+
+
+@media (max-width: 768px) {
+  .col-right,
+  .col-left {
+    width: 100%; 
+    padding: 0; 
+  }
+} */

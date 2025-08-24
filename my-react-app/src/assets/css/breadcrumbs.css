@@ -1,0 +1,42 @@
+/* .container.mx-auto.py-4 {
+  max-width: 1200px; 
+}
+
+ol.flex.space-x-2.text-sm.text-gray-600 {
+  color: #999; 
+  font-size: 14px; 
+  font-family: Arial, sans-serif; 
+  line-height: 1.5; 
+  white-space: nowrap; 
+  overflow-x: auto; 
+  -webkit-overflow-scrolling: touch; 
+  margin-left: 0 !important;
+  padding: 5px 0 !important;
+}
+
+li.flex.items-center {
+  display: inline-flex; 
+  align-items: center; 
+}
+
+li.flex.items-center a {
+  text-decoration: none; 
+  color: inherit; 
+}
+
+li.flex.items-center a:hover {
+  color: #e6951d; 
+  text-decoration: none;
+}
+
+span.mx-2 {
+  color: #999; 
+  margin: 0 0.75rem;
+}
+
+  .breadcrumb>li+li:before{
+        padding: 0 2px !important;
+      }
+      .breadcrumb li a[title=" Highlight Tours"] {
+        padding: 8px 3px;
+      } */
